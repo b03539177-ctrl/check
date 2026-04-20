@@ -420,4 +420,3 @@ Phase 3 (Month 5+):
 
 ---
 
-*Document prepared for: Comatric | Version 1.0 | April 2026*
